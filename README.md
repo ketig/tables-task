@@ -4,10 +4,6 @@ In this task, you will be asked to present tabular data on a web page. Pay atten
 
 Please, note you should edit the `src/index.html` file. We can't verify your solution if you use a different file.
 
-**Add the following tabular data to the web page:**
-
-![Table image](https://gitlab.com/gap-bs-front-end-autocode-documents/autocode-documents/-/raw/main/Structuring%20Tabular%20Data/table.PNG)
-
 **Raw Data for the table:**
 
 ```text
